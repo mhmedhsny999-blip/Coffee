@@ -1,0 +1,53 @@
+    body {
+      font-family: "Cairo", sans-serif;
+      background-color: #f8f5f2;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #472c1b;
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    #products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #bfa582;
+      background-color: #fffefe;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px #000000;
+      width: 180px;
+      padding: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    img {
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: #553726;
+      color: rgb(244, 239, 239);
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #63422e;
+    }
